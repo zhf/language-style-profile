@@ -1,0 +1,35 @@
+{
+  "name": "language-style-profiler",
+  "version": "1.0.0",
+  "description": "Extract language style profiles from long text using AI and intext",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "prepare": "npm run build",
+    "example:basic": "tsx examples/basic.ts"
+  },
+  "keywords": [
+    "nlp",
+    "language-analysis",
+    "text-analysis",
+    "openai",
+    "llm",
+    "style-profiling"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "intext": "^0.0.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ]
+}

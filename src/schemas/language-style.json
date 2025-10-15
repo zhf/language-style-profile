@@ -1,0 +1,154 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Language Style Profile",
+  "description": "A schema to define the dimensional preferences of a speaker's language style.",
+  "type": "object",
+  "properties": {
+    "lexicalChoice": {
+      "type": "object",
+      "description": "Preferences related to word selection.",
+      "properties": {
+        "formality": {
+          "type": "string",
+          "description": "The degree of formal versus informal language.",
+          "enum": ["formal", "neutral", "colloquial"]
+        },
+        "complexity": {
+          "type": "string",
+          "description": "The complexity and ornamentation of the vocabulary.",
+          "enum": ["ornate", "moderate", "simple"]
+        },
+        "concreteness": {
+          "type": "string",
+          "description": "The preference for abstract concepts versus concrete details.",
+          "enum": ["abstract", "balanced", "concrete"]
+        },
+        "jargonUsage": {
+          "type": "string",
+          "description": "The use of specialized terminology.",
+          "enum": ["technical", "accessible", "layman"]
+        }
+      }
+    },
+    "syntacticStructure": {
+      "type": "object",
+      "description": "Preferences related to sentence construction.",
+      "properties": {
+        "sentenceLength": {
+          "type": "string",
+          "description": "The typical length and rhythm of sentences.",
+          "enum": ["longForm", "varied", "shortForm"]
+        },
+        "parallelism": {
+          "type": "string",
+          "description": "The use of parallel structures (e.g.,排比) versus varied sentence forms.",
+          "enum": ["highlyParallel", "mixed", "highlyVaried"]
+        },
+        "voice": {
+          "type": "string",
+          "description": "The dominant grammatical voice.",
+          "enum": ["active", "mixed", "passive"]
+        },
+        "sentenceComplexity": {
+          "type": "string",
+          "description": "The structural complexity of sentences.",
+          "enum": ["complex", "moderate", "simple"]
+        }
+      }
+    },
+    "rhetoricalDevices": {
+      "type": "object",
+      "description": "Preferences in the use of rhetorical techniques.",
+      "properties": {
+        "metaphorUsage": {
+          "type": "string",
+          "description": "The frequency and creativity of metaphors and similes.",
+          "enum": ["frequent", "moderate", "sparse"]
+        },
+        "narrativeApproach": {
+          "type": "string",
+          "description": "The primary method of illustrating points.",
+          "enum": ["storyDriven", "hybrid", "dataDriven"]
+        },
+        "questioningStyle": {
+          "type": "string",
+          "description": "The use of questions to engage the audience.",
+          "enum": ["inquisitive", "neutral", "assertive"]
+        },
+        "literaryFlourish": {
+          "type": "string",
+          "description": "The use of poetic language, allusions, and classical references.",
+          "enum": ["ornate", "moderate", "minimal"]
+        }
+      }
+    },
+    "persuasiveAppeal": {
+      "type": "object",
+      "description": "The primary mode of persuasion (appeals to emotion, logic, or authority).",
+      "properties": {
+        "emotionalTone": {
+          "type": "string",
+          "description": "The dominant emotional appeal (Pathos).",
+          "enum": ["passionate", "empathetic", "objective"]
+        },
+        "logicalFlow": {
+          "type": "string",
+          "description": "The structure and rigor of the argument (Logos).",
+          "enum": ["linear", "thematic", "associative"]
+        },
+        "evidenceType": {
+          "type": "string",
+          "description": "The preferred type of evidence to support claims.",
+          "enum": ["anecdotal", "authoritative", "empirical"]
+        },
+        "persuasionFocus": {
+          "type": "string",
+          "description": "The primary persuasive appeal emphasis.",
+          "enum": ["ethos", "pathos", "logos", "balanced"]
+        }
+      }
+    },
+    "interactivity": {
+      "type": "object",
+      "description": "Preferences in audience engagement and interaction style.",
+      "properties": {
+        "audienceEngagement": {
+          "type": "string",
+          "description": "The level of direct interaction with the audience.",
+          "enum": ["dialogic", "participatory", "monologic"]
+        },
+        "personalDisclosure": {
+          "type": "string",
+          "description": "The degree of personal stories and vulnerability shared.",
+          "enum": ["high", "moderate", "low"]
+        },
+        "callToAction": {
+          "type": "string",
+          "description": "The explicitness and frequency of directives to the audience.",
+          "enum": ["explicit", "implicit", "absent"]
+        }
+      }
+    },
+    "informationDensity": {
+      "type": "object",
+      "description": "Preferences in information pacing and complexity.",
+      "properties": {
+        "contentPacing": {
+          "type": "string",
+          "description": "The speed at which information is delivered.",
+          "enum": ["dense", "moderate", "spacious"]
+        },
+        "conceptualDifficulty": {
+          "type": "string",
+          "description": "The intellectual demand placed on the audience.",
+          "enum": ["high", "medium", "low"]
+        },
+        "repetitionStyle": {
+          "type": "string",
+          "description": "The approach to reinforcing key messages.",
+          "enum": ["frequent", "strategic", "minimal"]
+        }
+      }
+    }
+  }
+}
